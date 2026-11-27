@@ -4,9 +4,9 @@ using namespace std;
 
 int main()
 {
-    int a, b;
+    long long a, b;
     cin>> a >> b;
-    int result = b - a;
+    long long result = b - a;
     cout<< result <<endl;
 
     return 0;
