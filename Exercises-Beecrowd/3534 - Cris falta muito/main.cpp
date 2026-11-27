@@ -9,6 +9,10 @@ int main()
 
     cin>> a >> b;
 
+    int result = b - a;
+
+    cout<< result <<endl;
+
 
 
 
