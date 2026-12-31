@@ -14,21 +14,21 @@ int main()
         cin>> h >> m ;
         totminA = (h*60)+ m;
 
-        if( (totminA > 420) && (totminP < totminA) )
+        if( (totminA > 420) && (totminP <= totminA) )
         {
             livre = false;
         }
 
-        if(livre)
-        {
-            cout<< "LIVRE" <<endl;
-        }
-        else
-        {
-            cout<< "FUMO" <<endl;
-        }
 
+    }
 
+    if(livre)
+    {
+        cout<< "LIVRE" <<endl;
+    }
+    else
+    {
+        cout<< "FUMO" <<endl;
     }
 
 
